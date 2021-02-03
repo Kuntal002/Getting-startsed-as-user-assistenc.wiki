@@ -1,4 +1,7 @@
-# Welcome to the Getting-started-as-user-assistance wiki!
+# Table of content
+[Title topic](#Welcome-to-wiki!)
+
+# Welcome to the wiki!
 ## We will discuss about how to use install software.
 1. Insert the CD into the computer.
 2. In the folder, click the .exe file.
@@ -10,6 +13,9 @@ Create a table
 --- |---
 DDR | Design Definition Report
 PRT | Pipe routing technique 
+
+For ore information refer
+
 
 Play Foot Ball
 
