@@ -3,3 +3,7 @@
 1. Insert the CD into the computer.
 2. In the folder, click the .exe file.
 3. Follow the instructions.
+
+Create a table
+| Key word | Details Information |
+--- | --- | ---
