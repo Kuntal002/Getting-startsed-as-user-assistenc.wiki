@@ -5,5 +5,8 @@
 3. Follow the instructions.
 
 Create a table
-| Key word | Details Information |
---- | --- | ---
+
+| Kay word | Details Information |
+--- |---
+DDR | Design Definition Report
+PRT | Pipe routing technique 
